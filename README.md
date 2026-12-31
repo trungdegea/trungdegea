@@ -27,7 +27,7 @@ Architecture, RESTful APIs.
 
 | 🌐 Website | 💼 LinkedIn | 🐦 Facebook | 🐙 GitHub | 📧 Email |
 | :----------: | :--------: | :--------: | :-------: | :------: |
-| [trungdegea.tech](https://www.trungdegea.tech/) | [in/trung-nguyen](https://www.linkedin.com/in/trung-nguyen-207ab3233/) | [@Trung-de-Gea](https://www.facebook.com/trungdegea.coyg/) | [@trungdegea](https://github.com/trungdegea) | [trungnmd3003@gmail.com](mailto:trungnmd3003@gmail.com) |
+| [trungdegea.tech](https://www.trungdegea.tech/) | [in/trung-nguyen](https://www.linkedin.com/in/francis-ngdev/) | [@Trung-de-Gea](https://www.facebook.com/trungdegea.coyg/) | [@trungdegea](https://github.com/trungdegea) | [trungnmd3003@gmail.com](mailto:trungnmd3003@gmail.com) |
 
 ---
 
